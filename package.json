@@ -1,0 +1,47 @@
+{
+  "name": "openruc",
+  "version": "0.1.0",
+  "description": "Free, open API client for Peru's SUNAT RUC: legal name, status and fiscal address. Legal entities only. Sponsored by Latinfo.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build:dataset": "node scripts/build-dataset.mjs"
+  },
+  "keywords": [
+    "peru",
+    "ruc",
+    "sunat",
+    "consulta-ruc",
+    "business-registry",
+    "company-data",
+    "kyb",
+    "open-data",
+    "latinfo"
+  ],
+  "author": "Latinfo (Carrera Haus E.I.R.L.)",
+  "license": "MIT",
+  "homepage": "https://openruc.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openruc/openruc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openruc/openruc/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

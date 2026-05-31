@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build / dataset output (generated from SUNAT's public file; see LEGAL.md before publishing)
+dist/
+*.zip
+*.txt
+*.csv
+*.tsv
+data/
+
+# Secrets and local config (never commit)
+.env
+.env.*
+*.local
+
+# OS / editor
+.DS_Store
